@@ -1,0 +1,140 @@
+@font-face {
+    font-family: norse, Arial, Helvetica, sans-serif;
+    src: url(./media/Norse.otf);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    margin: 0;
+    overflow: hidden;
+}
+
+* {
+    box-sizing: border-box;
+    font-size: 2dvh;
+}
+
+.norseFont {
+    font-family: norse, Arial, Helvetica, sans-serif;
+}
+
+.whiteFont {
+    color: white;
+}
+
+.mainLeft {
+    display: flex;
+    flex-direction: column;
+    flex: 2;
+    background-image: url("media/leavesBG.jpg");
+    background-size: cover;
+    align-items: center;
+    position: relative;
+    z-index: 20;
+}
+
+
+.mainLeft > div > a {
+    color: white;
+}
+
+.logoContainer {
+    display: flex;
+    align-items: center;
+    margin-top: 30dvh;
+    margin-bottom: auto;
+    height: 20dvh;
+    width: 100%;
+    background-color: rgba(78, 78, 78, 0.8);
+    justify-content: center;
+    gap: 2dvw;
+}
+
+.logoContainer > img {
+    max-height: 16dvh;
+}
+
+.logoContainer > div {
+    font-size: 16dvh;
+}
+
+.mainRight {
+    display: flex;
+    flex: 3;
+    flex-direction: column;
+}
+
+.mainRight > div {
+    display: flex;
+    flex-direction: column;
+    flex: 4;
+    gap: 2dvh;
+    padding: 4dvh 0 4dvh 2dvw;
+    background-color: rgb(238, 238, 238);
+}
+
+.mainRight > form {
+    display: flex;
+    flex: 3;
+    padding: 4dvh 4dvw 4dvh 4dvw;
+    gap: 2dvw;
+    box-shadow: 0 0 1dvb 0.5dvb rgba(0, 0, 0, 0.2);
+    position: relative;
+    z-index: 10;
+}
+
+.mainRight > form > div {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 16dvw;
+}
+
+.mainRight > form > div > label {
+    border: none;
+}
+
+.mainRight > form > div > input {
+    border-radius: 0.5dvb;
+    border: 2px solid rgb(208, 208, 208);
+    margin-bottom: auto;
+}
+
+button[type="submit"] {
+    width: 14dvw;
+    height: 5dvh;
+    border: none;
+    border-radius: 1dvb;
+    background-color: green;
+    color: white;
+}
+
+.mainRight > div > div > a {
+    color: green;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+input:invalid {
+    border-color: red;
+    box-shadow: 0 0 0.3dvb 0.5dvb rgba(255, 0, 0, 0.5);
+    position: relative;
+    z-index: 11;
+}
+
+input:valid {
+    border-color: greenyellow;
+    box-shadow: 0 0 0.3dvb 0.5dvb rgba(0, 255, 0, 0.5);
+    position: relative;
+    z-index: 11;
+}
+
+input:focus {
+    border-color: gold;
+    box-shadow: 0 0 0.3dvb 0.5dvb rgba(255, 255, 0, 0.5);
+    position: relative;
+    z-index: 11;
+}
