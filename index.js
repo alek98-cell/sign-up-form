@@ -5,14 +5,19 @@ let pwInput = document.querySelector("#password");
 let confirmPwInput = document.querySelector("#confirm_password");
 
 
+firstNameInput.addEventListener("input", (event) => {
+    let arr = firstNameInput.value;
+    window.prompt(arr);
+});
 
 function firstNameVal() {
     let arr = firstNameInput.value;
     window.prompt(arr);
 };
 
-function firstNameVal() {
-    window.prompt();
+function lastNameVal() {
+    let arr = lastNameInput.value;
+    window.prompt(arr);
 };
 
 function telVal() {
@@ -20,20 +25,8 @@ function telVal() {
 };
 
 function pwVal() {
-    if (pwInput is empty || confirmPwInput is empty) {
-    } else {
-        pwInput != confirmPwInput ? class wrong : class right;
-    }
+    
 };
 
 
 
-firstNameInput.addEventListener("keydown", ()=> firstNameVal());
-
-lastNameInput.addEventListener("keydown", ()=> lastNameVal());
-
-telInput.addEventListener("keydown", ()=> telVal());
-
-pwInput.addEventListener("keydown", ()=> pwVal());
-
-confirmPwInput.addEventListener("keydown", ()=> pwVal());
