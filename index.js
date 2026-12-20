@@ -4,29 +4,28 @@ let telInput = document.querySelector("#phone_number");
 let pwInput = document.querySelector("#password");
 let confirmPwInput = document.querySelector("#confirm_password");
 
+let alphabet = "qwertzuiopüasdfghjklöäyxcvbnmßQWERTZUIOPÜASDFGHJKLÖÄYXCVBNM";
+let alphabetArr = alphabet.split("");
+let numbers = "1234567890"
+let numbersArr = numbers.split("");
 
-firstNameInput.addEventListener("input", (event) => {
-    let arr = firstNameInput.value;
-    window.prompt(arr);
+pwInput.addEventListener("keydown", (event) => {
+    if (pwInput.checkValidity() == false) {
+        pwInput.reportValidity("Wrong character");
+    }
 });
 
-function firstNameVal() {
-    let arr = firstNameInput.value;
-    window.prompt(arr);
-};
+confirmPwInput.addEventListener("keydown", (event) => {
+    if (confirmPwInput.checkValidity() == false) {
+        confirmPwInput.reportValidity("password must contain an uppercase letters, numbers and symbols");
+    }
+});
 
-function lastNameVal() {
-    let arr = lastNameInput.value;
-    window.prompt(arr);
-};
 
 function telVal() {
     
 };
 
-function pwVal() {
-    
-};
 
 
 
