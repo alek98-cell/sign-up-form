@@ -78,6 +78,7 @@ body {
 
 .mainRight > form {
     display: flex;
+    flex-direction: column;
     flex: 3;
     padding: 4dvh 4dvw 4dvh 4dvw;
     gap: 2dvw;
@@ -88,16 +89,22 @@ body {
 
 .mainRight > form > div {
     display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 2dvw;
+}
+
+.mainRight > form > div > div {
+    display: flex;
     flex-direction: column;
-    height: 100%;
     width: 16dvw;
 }
 
-.mainRight > form > div > label {
+.mainRight > form > div > div > label {
     border: none;
 }
 
-.mainRight > form > div > input {
+.mainRight > form > div > div > input {
     border-radius: 0.5dvb;
     border: 2px solid rgb(208, 208, 208);
     margin-bottom: auto;
@@ -118,23 +125,23 @@ button[type="submit"] {
     text-decoration: none;
 }
 
-input:invalid {
+input:user-invalid {
     border-color: red;
-    box-shadow: 0 0 0.3dvb 0.5dvb rgba(255, 0, 0, 0.5);
+    box-shadow: 0 0 0.2dvb 0.2dvb rgba(255, 0, 0, 0.5);
     position: relative;
     z-index: 11;
 }
 
-input:valid {
+input:user-valid {
     border-color: greenyellow;
-    box-shadow: 0 0 0.3dvb 0.5dvb rgba(0, 255, 0, 0.5);
+    box-shadow: 0 0 0.2dvb 0.2dvb rgba(0, 255, 0, 0.5);
     position: relative;
     z-index: 11;
 }
 
 input:focus {
-    border-color: gold;
-    box-shadow: 0 0 0.3dvb 0.5dvb rgba(255, 255, 0, 0.5);
+    border-color: rgb(0, 89, 255);
+    box-shadow: 0 0 0.2dvb 0.2dvb rgba(0, 195, 255, 0.5);
     position: relative;
     z-index: 11;
 }

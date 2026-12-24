@@ -9,23 +9,9 @@ let alphabetArr = alphabet.split("");
 let numbers = "1234567890"
 let numbersArr = numbers.split("");
 
-pwInput.addEventListener("keydown", (event) => {
-    if (pwInput.checkValidity() == false) {
-        pwInput.reportValidity("Wrong character");
+confirmPwInput.addEventListener("input", (event) => {
+
+    if (confirmPwInput.value != confirmPwInput.value) {
+        confirmPwInput.setCustomValidity("Passwords are not matching!");
     }
 });
-
-confirmPwInput.addEventListener("keydown", (event) => {
-    if (confirmPwInput.checkValidity() == false) {
-        confirmPwInput.reportValidity("password must contain an uppercase letters, numbers and symbols");
-    }
-});
-
-
-function telVal() {
-    
-};
-
-
-
-
